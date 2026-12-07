@@ -5,25 +5,26 @@ class Rectangle {
 	  this.height=height;
 	}
 	getWidth(){
-		return width;
+		return this.width;
 	}
 	getHeight(){
-		return height;
+		return this.height;
 	}
 	getArea(){
-		return width*height;
+		return this.width*this.height;
 	}
 }
 
 class Square extends square {
-	constructor(){
-		super();
+	constructor(side){
+		this.height=side;
+		this.width=side;
 	}
 	getArea(){
-		return width*height;
+		return this.width**2 ;
 	}
 	getPerimeter(){
-		return 4*width;
+		return this.width*4;
 	}
 }
 
