@@ -1,30 +1,30 @@
 //complete this code
 class Rectangle {
-	constructor(width,height){
-      this.width=width;
-	  this.height=height;
+	constructor(widt,heigh){
+      this.widt=widt;
+	  this.heigh=heigh;
 	}
 	Width(){
-		return this.width;
+		return this.widt;
 	}
 	Height(){
-		return this.height;
+		return this.heigh;
 	}
 	getArea(){
-		return this.width*this.height;
+		return this.widt*this.heigh;
 	}
 }
 
 class Square extends Rectangle {
 	constructor(side){
-		this.height=side;
-		this.width=side;
+		this.heigh=side;
+		this.widt=side;
 	}
 	getArea(){
-		return this.width**2 ;
+		return this.widt**2 ;
 	}
 	getPerimeter(){
-		return this.width*4;
+		return this.widt*4;
 	}
 }
 
