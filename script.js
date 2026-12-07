@@ -4,10 +4,10 @@ class Rectangle {
       this.width=width;
 	  this.height=height;
 	}
-	getWidth(){
+	Width(){
 		return this.width;
 	}
-	getHeight(){
+	Height(){
 		return this.height;
 	}
 	getArea(){
@@ -15,7 +15,7 @@ class Rectangle {
 	}
 }
 
-class Square extends square {
+class Square extends Rectangle {
 	constructor(side){
 		this.height=side;
 		this.width=side;
